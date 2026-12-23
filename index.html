@@ -429,6 +429,21 @@ p{font-size:18px;}
   .prix-card-solo::after{content:"";display:block;height:62px;}
 }
   .prix-card-solo .prix-cta{font-weight:700;}
+  /* PHOTO HEADER, mobile */
+@media(max-width:680px){
+  .hv .hero-photo{width:100%;max-width:380px;height:auto;aspect-ratio:4/5;object-position:center 25%;margin:0 auto;}
+}
+
+/* PHOTO COMMENT ÇA MARCHE, ordinateur */
+@media(min-width:681px){
+  .programme-inner{grid-template-columns:1fr 320px;gap:32px;}
+  .programme-photo{aspect-ratio:3/4;object-position:center;}
+}
+
+/* PHOTO COMMENT ÇA MARCHE, mobile */
+@media(max-width:680px){
+  .programme-photo{height:auto;aspect-ratio:4/5;object-position:65% top;}
+}
 </style>
 </head>
 <body>
@@ -645,6 +660,19 @@ p{font-size:18px;}
   </div>
 </section>
 
+  <!-- TÉMOIGNAGES -->
+<section class="temoignages-section" id="temoignages">
+  <div class="container">
+    <div class="temo-separator"></div>
+        <h2 class="temo-title" style="font-size:clamp(24px,4vw,36px);">Elles en parlent</h2>
+    <div id="temo-container">
+      <div class="temo-card">
+        <p class="temo-loading">Chargement…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- COMMENT CA MARCHE -->
 <section class="section programme">
   <div class="container">
@@ -722,19 +750,10 @@ p{font-size:18px;}
     </div>
   </div>
 </section>
-
-<!-- TÉMOIGNAGES -->
-<section class="temoignages-section" id="temoignages">
-  <div class="container">
-    <div class="temo-separator"></div>
-        <h2 class="temo-title" style="font-size:clamp(24px,4vw,36px);">Elles en parlent</h2>
-    <div id="temo-container">
-      <div class="temo-card">
-        <p class="temo-loading">Chargement…</p>
-      </div>
-    </div>
-  </div>
-</section>
+  
+  <div class="footer-cta" style="padding:8px 20px 56px;">
+  <a href="https://monica-bonetti.systeme.io/reset" class="cta-btn" target="_blank">Je rejoins Reset pour retrouver des rires en famille.</a>
+</div>
 
 <!-- FREIN — TITRE SUR TERRACOTTA -->
 <section style="background:var(--terra);padding:32px 0;">
@@ -1049,8 +1068,10 @@ p{font-size:18px;}
     <div class="faq-item">
       <h3>Je n'ai pas le temps de regarder des vidéos.</h3>
       <p>Les vidéos sont de 5 à 15 minutes. Tu peux les écouter dans la voiture, en buvant ton café ou le soir avant d'allumer la télé. Les outils complètent les vidéos pour un passage à l'action rapide et facile, plus besoin d'y revenir.</p>
+    <div class="footer-cta" style="padding:32px 0 0;background:transparent;">
+  <a href="https://monica-bonetti.systeme.io/reset" class="cta-btn" target="_blank">Je crée de beaux souvenirs maintenant</a>
     </div>
-    <div class="faq-item">
+        <div class="faq-item">
       <h3>J'ai déjà essayé des trucs, rien ne tient.</h3>
       <p>Parce que les outils seuls ne fonctionnent pas. Le mindset te fait passer à l'action, changer de posture, adapter facilement le cadre et tenir sur la longueur.<br><br>Avec un simple planning, ça ne tiendra jamais, pire encore, tu ne sais même pas par où commencer.</p>
     </div>
